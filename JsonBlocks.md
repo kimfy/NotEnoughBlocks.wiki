@@ -98,3 +98,75 @@ Click on the property name for more information.
 | useNeighborBrightness | boolean |                                                                                                | false               |
 
 These are all the allowed values you can set on your block. Note that the ones that have both a String and Array, for example the `texture` and `textures` property cannot both be set, use only one of them.
+
+### Shapes
+Shapes have been implemented as a way of specifying what type of block you want to create. They've also been implemented because most shapes need a seperate render.
+
+| Shape                   | Comment                                                                     | Texture Information                                                       |
+|-------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| normal                  | The default shape. 1x1 cube like a stone or cobblestone.                    |                                                                           |
+| stair                   |                                                                             |                                                                           |
+| slab                    |                                                                             |                                                                           |
+| glass                   |                                                                             |                                                                           |
+| stained_glass           |                                                                             |                                                                           |
+| wall                    |                                                                             |                                                                           |
+| fence                   |                                                                             |                                                                           |
+| anvil                   |                                                                             |                                                                           |
+| brewing_stand           |                                                                             |                                                                           |
+| pressure_plate          |                                                                             |                                                                           |
+| beacon                  |                                                                             |                                                                           |
+| bed                     |                                                                             |                                                                           |
+| bush                    |                                                                             |                                                                           |
+| button                  |                                                                             |                                                                           |
+| cactus                  |                                                                             |                                                                           |
+| cake                    |                                                                             |                                                                           |
+| carpet                  |                                                                             |                                                                           |
+| cauldron                |                                                                             |                                                                           |
+| cocoa                   |                                                                             |                                                                           |
+| crop                    | Wheat, carrot, potato                                                       |                                                                           |
+| daylight_detector       |                                                                             |                                                                           |
+| deadbush                |                                                                             |                                                                           |
+| directional             | Furnace like block where the 1st index of  `textures` will face the player. | The texture at index 2 will be the face                                   |
+| door                    |                                                                             | Texture at 0th index is the top of the door, 1st index is the lower part. |
+| double_plant            |                                                                             |                                                                           |
+| dragon_egg              |                                                                             |                                                                           |
+| enchanting_table        |                                                                             |                                                                           |
+| falling                 |                                                                             |                                                                           |
+| fence_gate              |                                                                             |                                                                           |
+| farmland                |                                                                             |                                                                           |
+| flower                  |                                                                             |                                                                           |
+| flower_pot              |                                                                             |                                                                           |
+| grass                   |                                                                             | Index - 0: bottom, 1: top, 2: side, 3: side overlay, 4: side snowed.      |
+| ice                     |                                                                             |                                                                           |
+| ladder                  |                                                                             |                                                                           |
+| leaves                  |                                                                             | Index - 0: fancy graphics texture, 1: fast graphics texture               |
+| lever                   |                                                                             |                                                                           |
+| lilypad                 |                                                                             |                                                                           |
+| liquid                  |                                                                             |                                                                           |
+| mushroom                | The plant                                                                   |                                                                           |
+| mushroom_block          |                                                                             |                                                                           |
+| pane                    | Iron Bar, glass pane, stained glass pane                                    | Glass panes - Index - 0: top texture, 1: front texture                    |
+| rail                    |                                                                             |                                                                           |
+| redstone_lamp           |                                                                             |                                                                           |
+| redstone_torch          |                                                                             |                                                                           |
+| reed                    |                                                                             |                                                                           |
+| rotating                | Log, pillar etc.                                                            | Index - 0 & 1: bottom, top. 2: side                                       |
+| sapling                 |                                                                             |                                                                           |
+| sign                    |                                                                             |                                                                           |
+| skull                   |                                                                             |                                                                           |
+| slime_block             |                                                                             |                                                                           |
+| snow                    |                                                                             |                                                                           |
+| snow_layer              |                                                                             |                                                                           |
+| sugar_cane              |                                                                             |                                                                           |
+| tallgrass               |                                                                             |                                                                           |
+| torch                   |                                                                             |                                                                           |
+| trapdoor                |                                                                             |                                                                           |
+| tripwire                |                                                                             |                                                                           |
+| tripwire_hook           |                                                                             |                                                                           |
+| vine                    |                                                                             |                                                                           |
+| web                     |                                                                             |                                                                           |
+| weighted_pressure_plate |                                                                             |                                                                           |
+| chorus_plant            |                                                                             |                                                                           |
+| chorus_flower           |                                                                             |                                                                           |
+| end_rod                 |                                                                             |                                                                           |
+|                         |                                                                             |                                                                           |
