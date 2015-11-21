@@ -53,3 +53,46 @@ That is the simplest block you can create, it will have these properties assigne
 | mobility              | 0              |
 | enableStats           | true           |
 | useNeighborBrightness | false          |
+
+### All properties
+Click on the property name for more information.
+
+| Property              | Type    | Description                                                                                    | Default Value       |
+|-----------------------|---------|------------------------------------------------------------------------------------------------|---------------------|
+| displayName           | String  | Name of this block                                                                             | "Name of the Block" |
+| unlocalizedName       | String  |                                                                                                | null                |
+| identifier            | String  |                                                                                                | null                |
+| shape                 | String  | The shape of this block                                                                        | "normal"            |
+| texture               | String  | The name of the texture to use. Must be located in resources folder                            | null                |
+| textures              | Array   | An array containing textures for the block. Used for multi textured blocks.                    | null                |
+| drop                  | String  | Sets the drop of this block. Drops itself if null.                                             | null                |
+| drops                 | Array   | Used for when you want multiple items to drop when breaking this block.                        | null                |
+| lore                  | String  | A string of text to display on this item's tooltip.                                            | null                |
+| multiLore             | Array   | An array containing lines of lore to put on this tooltip.                                      | null                |
+| oreDict               | String  | String containing what Ore Dictionary group to put this block in.                              | null                |
+| oreDicts              | Array   | Array containing multiple Ore Dictionary groups.                                               | null                |
+| hardness              | float   | Defines how many hits it takes to break this block.                                            | 1.5                 |
+| resistance            | float   | Defines how resistant this block is to explosions.                                             | 10.0                |
+| stepSound             | String  | Sets the type of sound to play when breaking or placing this block. Also walked on.            | stone               |
+| material              | String  | The material of this block.                                                                    | rock                |
+| creativeTab           | String  | What creative tab to put this item in.                                                         | buildingblocks      |
+| opaque                | boolean | If this block is not opaque(full 1*1 cube) set to false. Advanced users only.                  | true                |
+| stained               | boolean | If this block is stained, set to true. Advanced users only as stained_glass is a category.     | false               |
+| toolType              | String  | A string containing what tool can harvest this block. E.g shovel, pickaxe, axe...              | null                |
+| harvestLevel          | int     | What metal group can harvest this block.                                                       | 0                   |
+| beaconBase            | boolean | If this block should be counted as a valid beacon base block.                                  | false               |
+| silkTouch             | boolean | If true, this block can be silk touched.                                                       | true                |
+| enchantAmplifier      | boolean | If set to true, this block can be used to boost the enchant level in an enchantment table.     | false               |
+| maxStackSize          | int     | Sets the amount of this block you can hold in one slot. (Ender Pearl = 16)                     | 64                  |
+| slipperiness          | float   | Sets the slipperiness floating point value of this block, the higher it is, the more slippery. | 0.68                |
+| sensitivity           | String  | Used when creating pressure plates.                                                            | null                |
+| deadBush              | boolean | Used for coloring a dead bush. Advanced users only.                                            | null                |
+| lightLevel            | float   | The amount of light this block emits. (Glowstone = 1)                                          | 0.0                 |
+| lightOpacity          | int     | How much light this block blocks from going through.                                           | 255                 |
+| canBlockGrass         | boolean | If this block is a grass block, set to true. Advanced users only.                              | false               |
+| blockParticleGravity  | float   |                                                                                                | 1.0                 |
+| mobility              | int     |                                                                                                | 0                   |
+| enableStats           | boolean |                                                                                                | true                |
+| useNeighborBrightness | boolean |                                                                                                | false               |
+
+These are all the allowed values you can set on your block. Note that the ones that have both a String and Array, for example the `texture` and `textures` property cannot both be set, use only one of them.
