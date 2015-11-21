@@ -171,6 +171,23 @@ Shapes have been implemented as a way of specifying what type of block you want 
 | end_rod                 |                                                                             |                                                                           |
 |                         |                                                                             |                                                                           |
 
+### Step Sounds (`stepSounds`)
+These are the valid sound types in Minecraft
+| Name   |
+|--------|
+| stone  |
+| wood   |
+| gravel |
+| grass  |
+| piston |
+| metal  |
+| glass  |
+| cloth  |
+| sand   |
+| snow   |
+| ladder |
+| anvil  |
+
 ### File Structure
 The structure of your `json` file is important for the file to be read correctly. Before you do anything with JsonBlocks I recommend you go to `json.org` and learn the syntax - this will be of great help. Anyways, the file need to be constructed of a single `Object`:
 
