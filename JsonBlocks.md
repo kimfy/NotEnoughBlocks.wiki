@@ -182,4 +182,49 @@ Here are some examples to get you going.
 ### Diamond Block
 Say you want a Diamond Block in your game, without creating your own mod it's super simple with the **JsonBlocks** module from **NotEnoughBlocks**.
 
-First off, we start by creating a new `json` in `config/notenoughblocks/json`, I'll just name mine `conquest32` as I'll be using a Conquest diamond block texture. Open the file, set up the structure as shown [here](#file-structure).
+First off, we start by creating a new `json` in `config/notenoughblocks/json`, I'll just name mine `conquest32` as I'll be using a Conquest diamond block texture. Open the file, set up the structure as shown [here](#file-structure). Start up by creating a new `Object` in our `blocks` list:
+
+```
+{
+    "blocks": [
+        {
+
+        }
+    ]
+}
+```
+
+Give it a display name of Diamond Block
+
+```
+{
+    "blocks": [
+        {
+            "displayName": "Diamond Block"
+        }
+    ]
+}
+```
+
+Set some properties...
+
+```
+{
+    "blocks": [
+        {
+            "displayName": "Diamond Block",
+            "material": "iron",
+            "stepSound": "metal",
+            "creativeTab": "search",
+            "beaconBase": true,
+            "texture": "conquest/diamond_block"
+        }
+    ]
+}
+```
+
+I'm pretty happy with that, let's save it and load up the game and see how it turned out.
+>__Remember__ to save it in `minecraft/config/notenoughblocks/json/`
+
+Fantastic, it turned out just like I wanted!
+![Diamond Block](http://imgur.com/a/oN0V4)
