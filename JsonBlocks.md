@@ -170,3 +170,9 @@ Shapes have been implemented as a way of specifying what type of block you want 
 | chorus_flower           |                                                                             |                                                                           |
 | end_rod                 |                                                                             |                                                                           |
 |                         |                                                                             |                                                                           |
+
+### Examples
+Here are some examples to get you going. 
+
+>__Tip__. I suggest you read through a neb-created `json` if you have issues with generating the more advanced blocks, the grass block for example is a bit complex.
+
