@@ -228,3 +228,20 @@ I'm pretty happy with that, let's save it and load up the game and see how it tu
 
 Fantastic, it turned out just like I wanted!
 [Images](http://imgur.com/a/LfQuX)
+Now that's a really simple block, we didn't even specify the shape, NEB does it all for us. Let's go for something a bit more advanced, let's expand on this block and turn it into a fence block, add the `shape` property and set it equal to `fence`, also change it's name to `Diamond Block Fence` like so:
+
+```
+{
+    "blocks": [
+        {
+            "displayName": "Diamond Block Fence",
+            "shape": "fence",
+            "material": "iron",
+            "stepSound": "metal",
+            "creativeTab": "search",
+            "beaconBase": true,
+            "texture": "conquest/diamond_block"
+        }
+    ]
+}
+```
