@@ -99,7 +99,7 @@ Click on the property name for more information.
 
 These are all the allowed values you can set on your block. Note that the ones that have both a String and Array, for example the `texture` and `textures` property cannot both be set, use only one of them.
 
-### Shapes
+### Shapes (`shape`)
 Shapes have been implemented as a way of specifying what type of block you want to create. They've also been implemented because most shapes need a seperate render.
 
 | Shape                   | Comment                                                                     | Texture Information                                                       |
@@ -171,7 +171,7 @@ Shapes have been implemented as a way of specifying what type of block you want 
 | end_rod                 |                                                                             |                                                                           |
 |                         |                                                                             |                                                                           |
 
-### Step Sounds (`stepSounds`)
+### Step Sounds (`stepSound`)
 These are the valid sound types in Minecraft.
 
 | Name   |
@@ -188,6 +188,75 @@ These are the valid sound types in Minecraft.
 | snow   |
 | ladder |
 | anvil  |
+
+### Material (`material`)
+These are the valid material types in Minecraft.
+
+| Name           |
+|----------------|
+| air            |
+| grass          |
+| ground         |
+| wood           |
+| rock           |
+| iron           |
+| anvil          |
+| water          |
+| lava           |
+| leaves         |
+| plants         |
+| vine           |
+| sponge         |
+| cloth          |
+| fire           |
+| sand           |
+| circuits       |
+| carpet         |
+| glass          |
+| redstone_light |
+| tnt            |
+| coral          |
+| ice            |
+| packed_ice     |
+| snow           |
+| crafted_snow   |
+| cactus         |
+| clay           |
+| gourd          |
+| dragon_egg     |
+| portal         |
+| cake           |
+| web            |
+| piston         |
+
+### Creative Tabs (`creativeTab`)
+These are all the valid creative tabs you can use in Minecraft.
+
+| Name           |
+|----------------|
+| blocks         |
+| buildingblocks |
+| decorations    |
+| redstone       |
+| transport      |
+| misc           |
+| search         |
+| food           |
+| tools          |
+| combat         |
+| brewing        |
+| materials      |
+| inventory      |
+
+### Sensitivity (`sensitivity`)
+These are all the valid sensitivities used for Pressure Plates in Minecraft.
+
+| Name       |
+|------------|
+| everything |
+| mobs       |
+| players    |
+
 
 ### File Structure
 The structure of your `json` file is important for the file to be read correctly. Before you do anything with JsonBlocks I recommend you go to `json.org` and learn the syntax - this will be of great help. Anyways, the file need to be constructed of a single `Object`:
