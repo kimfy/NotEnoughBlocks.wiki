@@ -17,7 +17,7 @@ Blocks are categorized by their unique properties, like `material`, `stepSound` 
 ## Getting started
 There are some "templates" you can use when creating a block. These are applied when specifying the `shape` of your block. If all you want is a Stone block, the only `json` you need to write is:
 
-```
+```json
 {
     "blocks": [
         {
@@ -172,7 +172,42 @@ Shapes have been implemented as a way of specifying what type of block you want 
 |                         |                                                                             |                                                                           |
 
 ### File Structure
-Very important
+The structure of your `json` file is important for the file to be read correctly. Before you do anything with JsonBlocks I recommend you go to `json.org` and learn the syntax - this will be of great help. Anyways, the file need to be constructed of a single `Object`:
+
+```json
+{
+
+}
+```
+Inside the `Object`, we need an `array` called `blocks` - exactly like that:
+```json
+{
+    "blocks": [
+
+    ]
+}
+```
+Inside the `blocks` `array` is where all the blocks you create go:
+```json
+{
+    "blocks": [
+        {
+            "property": value
+        },
+        {
+            "property": value
+        },
+        {
+            "property": value
+        },
+        {
+            "property": value
+        }
+    ]
+}
+```
+
+>__Tip__. Run your `json` file through [JsonLint](https://jsonlint.com) to make sure your `json` is valid.
 
 ### Examples
 Here are some examples to get you going. 
@@ -184,7 +219,7 @@ Say you want a Diamond Block in your game, without creating your own mod it's su
 
 First off, we start by creating a new `json` in `config/notenoughblocks/json`, I'll just name mine `conquest32` as I'll be using a Conquest diamond block texture. Open the file, set up the structure as shown [here](#file-structure). Start up by creating a new `Object` in our `blocks` list:
 
-```
+```json
 {
     "blocks": [
         {
@@ -196,7 +231,7 @@ First off, we start by creating a new `json` in `config/notenoughblocks/json`, I
 
 Give it a display name of Diamond Block
 
-```
+```json
 {
     "blocks": [
         {
@@ -208,7 +243,7 @@ Give it a display name of Diamond Block
 
 Set some properties...
 
-```
+```json
 {
     "blocks": [
         {
@@ -230,7 +265,7 @@ Fantastic, it turned out just like I wanted! See the [images](http://imgur.com/a
 
 Now that's a really simple block, we didn't even specify the shape, NEB does it all for us. Let's go for something a bit more advanced, let's expand on this block and turn it into a fence block, add the `shape` property and set it equal to `fence`, also change it's name to `Diamond Block Fence` like so:
 
-```
+```json
 {
     "blocks": [
         {
