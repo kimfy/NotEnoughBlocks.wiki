@@ -172,7 +172,8 @@ Shapes have been implemented as a way of specifying what type of block you want 
 |                         |                                                                             |                                                                           |
 
 ### Step Sounds (`stepSounds`)
-These are the valid sound types in Minecraft
+These are the valid sound types in Minecraft.
+
 | Name   |
 |--------|
 | stone  |
