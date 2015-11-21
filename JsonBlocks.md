@@ -2,7 +2,7 @@
 
 JsonBlocks is a module to NotEnoughBlocks that will let you create your own blocks through `.json` files. This is extremely easy but some blocks and shapes requires you to specify textures in a specific order.
 
-__Note__. `JSON` files go in `.../minecraft/config/notenoughblocks/json`
+>__Note__. `JSON` files go in `.../minecraft/config/notenoughblocks/json`
 
 ### Important Information
 The following information is extremely important, I highly suggest you read through it if you plan on creating your own blocks. 
