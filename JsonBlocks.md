@@ -192,16 +192,16 @@ Inside the `blocks` `array` is where all the blocks you create go:
 {
     "blocks": [
         {
-            "property": value
+            "property": "value"
         },
         {
-            "property": value
+            "property": true
         },
         {
-            "property": value
+            "property": false
         },
         {
-            "property": value
+            "property": ["ArrayElement0"]
         }
     ]
 }
