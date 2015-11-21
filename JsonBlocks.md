@@ -281,6 +281,6 @@ Now that's a really simple block, we didn't even specify the shape, NEB does it 
 }
 ```
 
-Great, load your game up and it should look like [this](http://imgur.com/a/cYa2A). Hilarious! As you can tell, creating blocks is extremely easy. Play around with the different values and see what crazy stuff you can come up with!
+Great, load your game up and it should look like [this](http://imgur.com/a/cYa2A). Awesome, right? As you can tell, creating blocks is extremely easy. Play around with the different values and see what crazy stuff you can come up with!
 
 >__Note__. Currently `drop` and `drops` are not yet implemented. They will be covered once they are!
