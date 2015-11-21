@@ -226,8 +226,8 @@ Set some properties...
 I'm pretty happy with that, let's save it and load up the game and see how it turned out.
 >__Remember__ to save it in `minecraft/config/notenoughblocks/json/`
 
-Fantastic, it turned out just like I wanted!
-[Images](http://imgur.com/a/LfQuX)
+Fantastic, it turned out just like I wanted! See the [images](http://imgur.com/a/LfQuX) of it.
+
 Now that's a really simple block, we didn't even specify the shape, NEB does it all for us. Let's go for something a bit more advanced, let's expand on this block and turn it into a fence block, add the `shape` property and set it equal to `fence`, also change it's name to `Diamond Block Fence` like so:
 
 ```
@@ -245,3 +245,9 @@ Now that's a really simple block, we didn't even specify the shape, NEB does it 
     ]
 }
 ```
+
+Great, load your game up and it should look like this [images](http://imgur.com/a/cYa2A). Hilarious!
+---
+As you can tell, creating blocks is extremely easy. Play around with the different values and see what crazy stuff you can come up with!
+
+>__Note__. Currently `drop` and `drops` are not yet implemented. They will be covered once they are!
