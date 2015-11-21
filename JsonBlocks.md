@@ -246,7 +246,7 @@ Now that's a really simple block, we didn't even specify the shape, NEB does it 
 }
 ```
 
-Great, load your game up and it should look like this [images](http://imgur.com/a/cYa2A). Hilarious!
+Great, load your game up and it should look like [this](http://imgur.com/a/cYa2A). Hilarious!
 ---
 As you can tell, creating blocks is extremely easy. Play around with the different values and see what crazy stuff you can come up with!
 
