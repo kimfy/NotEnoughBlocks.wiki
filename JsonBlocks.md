@@ -171,8 +171,15 @@ Shapes have been implemented as a way of specifying what type of block you want 
 | end_rod                 |                                                                             |                                                                           |
 |                         |                                                                             |                                                                           |
 
+### File Structure
+Very important
+
 ### Examples
 Here are some examples to get you going. 
 
 >__Tip__. I suggest you read through a neb-created `json` if you have issues with generating the more advanced blocks, the grass block for example is a bit complex.
 
+### Diamond Block
+Say you want a Diamond Block in your game, without creating your own mod it's super simple with the **JsonBlocks** module from **NotEnoughBlocks**.
+
+First off, we start by creating a new `json` in `config/notenoughblocks/json`, I'll just name mine `conquest32` as I'll be using a Conquest diamond block texture. Open the file, set up the structure as shown [here](#file_structure).
