@@ -5,6 +5,6 @@
   * [Why?](https://github.com/kimfy/NotEnoughBlocks/wiki/Home#why "Why?")
   * [How?](https://github.com/kimfy/NotEnoughBlocks/wiki/Home#how "How?")
 * [**Tutorials**](https://github.com/kimfy/NotEnoughBlocks/wiki/Tutorials "Tutorials")
-  * [Installing](https://github.com/kimfy/NotEnoughBlocks/wiki/Tutorials#installing "Installing NotEnoughBlocks")
   * [NotEnoughBlocks](https://github.com/kimfy/NotEnoughBlocks/wiki/Tutorials)
+    * [Installing](https://github.com/kimfy/NotEnoughBlocks/wiki/Tutorials#installing "Installing NotEnoughBlocks")
   * [JsonBlocks](https://github.com/kimfy/NotEnoughBlocks/wiki/Tutorials#jsonblocks "JsonBlocks")
