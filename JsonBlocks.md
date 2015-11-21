@@ -227,4 +227,4 @@ I'm pretty happy with that, let's save it and load up the game and see how it tu
 >__Remember__ to save it in `minecraft/config/notenoughblocks/json/`
 
 Fantastic, it turned out just like I wanted!
-![Diamond Block](http://imgur.com/a/oN0V4)
+[Images](http://imgur.com/a/LfQuX)
